@@ -1,0 +1,57 @@
+<!doctype html>
+<html lang="it">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="robots" content="noindex, nofollow">
+  <title>Verifica di informatica</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <main>
+    <section id="intro">
+      <h1>Se sei qui, è perché sei uno schiavo della gleba e agogni l'accesso al materiale di alto rango.</h1>
+      <p>Gratuitamente, di certo no. Dimostrami dunque le tue conoscenze: dieci quesiti d'informatica, e almeno <b>otto responsi esatti</b> ti schiuderanno il testo.</p>
+      <p class="small">Nessuna correzione quesito per quesito: il verdetto giungerà solo alla fine. Se fallirai ti sarà concesso di riprovare, ma i quesiti muteranno.</p>
+      <button id="start" class="btn">Inizia</button>
+    </section>
+
+    <section id="quiz" hidden>
+      <div class="top">
+        <span id="count">Domanda 1 di 10</span>
+        <span class="bar"><i id="fill"></i></span>
+      </div>
+      <h2 id="question"></h2>
+      <form id="options" autocomplete="off"></form>
+      <button id="next" class="btn" disabled>Avanti</button>
+    </section>
+
+    <section id="result" hidden>
+      <p id="checking">Controllo le risposte…</p>
+      <div id="score" hidden>
+        <p class="big" id="scoreText"></p>
+        <p id="scoreMsg"></p>
+        <button id="retry" class="btn" hidden>Riprova</button>
+      </div>
+      <div id="unlocked" hidden>
+        <pre id="secret"></pre>
+        <div class="row">
+          <button id="copy" class="btn">Copia testo</button>
+          <span id="copied" class="small" hidden>Copiato.</span>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <div id="warn" hidden>
+    <div>
+      <h1 id="warnTitle"></h1>
+      <p id="warnText"></p>
+      <button id="warnBtn" class="btn">Ho inteso</button>
+    </div>
+  </div>
+
+  <script src="data.js"></script>
+  <script src="script.js"></script>
+</body>
+</html>
